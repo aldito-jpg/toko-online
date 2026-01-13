@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #3399ff, #003366);
+  color: white;
+  text-align: center;
+}
+
+.hero {
+  padding: 60px 20px;
+}
+
+.welcome {
+  font-size: 48px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.subtext {
+  font-size: 32px;
+  margin-top: -10px;
+}
+
+.contact {
+  background-color: #001f3f;
+  padding: 40px 20px;
+}
+
+.contact h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.contact-buttons a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.Instragam{
+  background-color: #fa00ed;
+}

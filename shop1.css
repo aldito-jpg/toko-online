@@ -1,0 +1,37 @@
+/* Layout 2 kolom */
+.contact-info,
+.contact-form {
+    width: 42%;
+    float: left;
+    border: 1px solid #999;
+    padding: 20px;
+    box-sizing: border-box;
+}
+/* Jarak antar kolom */
+.contact-info {
+    margin-right: 4%;
+}
+/* Form */
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+/* Tombol */
+.contact-form button {
+    padding: 10px 20px;
+    border: none;
+    background: #333;
+    color: #fff;
+    cursor: pointer;
+}
+.contact-form button:hover {
+    background: #555;
+}
